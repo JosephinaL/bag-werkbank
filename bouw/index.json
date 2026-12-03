@@ -1,0 +1,2059 @@
+{
+"peil": "2026-11-30",
+"buurtjaar": "2026",
+"formaat": 1,
+"gemeenten": {
+"0014": {
+"naam": "Groningen",
+"panden": 3004,
+"vbo": 6120,
+"kb": 159
+},
+"0034": {
+"naam": "Almere",
+"panden": 5040,
+"vbo": 8157,
+"kb": 224
+},
+"0037": {
+"naam": "Stadskanaal",
+"panden": 352,
+"vbo": 457,
+"kb": 18
+},
+"0047": {
+"naam": "Veendam",
+"panden": 312,
+"vbo": 440,
+"kb": 16
+},
+"0050": {
+"naam": "Zeewolde",
+"panden": 1196,
+"vbo": 812,
+"kb": 38
+},
+"0059": {
+"naam": "Achtkarspelen",
+"panden": 405,
+"vbo": 413,
+"kb": 19
+},
+"0060": {
+"naam": "Ameland",
+"panden": 221,
+"vbo": 194,
+"kb": 11
+},
+"0072": {
+"naam": "Harlingen",
+"panden": 266,
+"vbo": 561,
+"kb": 15
+},
+"0074": {
+"naam": "Heerenveen",
+"panden": 839,
+"vbo": 822,
+"kb": 34
+},
+"0080": {
+"naam": "Leeuwarden",
+"panden": 3765,
+"vbo": 4336,
+"kb": 142
+},
+"0085": {
+"naam": "Ooststellingwerf",
+"panden": 737,
+"vbo": 525,
+"kb": 28
+},
+"0086": {
+"naam": "Opsterland",
+"panden": 716,
+"vbo": 395,
+"kb": 26
+},
+"0088": {
+"naam": "Schiermonnikoog",
+"panden": 30,
+"vbo": 25,
+"kb": 2
+},
+"0090": {
+"naam": "Smallingerland",
+"panden": 1109,
+"vbo": 913,
+"kb": 42
+},
+"0093": {
+"naam": "Terschelling",
+"panden": 201,
+"vbo": 152,
+"kb": 9
+},
+"0096": {
+"naam": "Vlieland",
+"panden": 87,
+"vbo": 90,
+"kb": 4
+},
+"0098": {
+"naam": "Weststellingwerf",
+"panden": 941,
+"vbo": 514,
+"kb": 32
+},
+"0106": {
+"naam": "Assen",
+"panden": 1580,
+"vbo": 1970,
+"kb": 61
+},
+"0109": {
+"naam": "Coevorden",
+"panden": 643,
+"vbo": 490,
+"kb": 29
+},
+"0114": {
+"naam": "Emmen",
+"panden": 2124,
+"vbo": 1892,
+"kb": 79
+},
+"0118": {
+"naam": "Hoogeveen",
+"panden": 697,
+"vbo": 1031,
+"kb": 36
+},
+"0119": {
+"naam": "Meppel",
+"panden": 1042,
+"vbo": 1153,
+"kb": 41
+},
+"0141": {
+"naam": "Almelo",
+"panden": 1910,
+"vbo": 1831,
+"kb": 77
+},
+"0147": {
+"naam": "Borne",
+"panden": 994,
+"vbo": 529,
+"kb": 33
+},
+"0148": {
+"naam": "Dalfsen",
+"panden": 781,
+"vbo": 600,
+"kb": 32
+},
+"0150": {
+"naam": "Deventer",
+"panden": 1686,
+"vbo": 2039,
+"kb": 69
+},
+"0153": {
+"naam": "Enschede",
+"panden": 2075,
+"vbo": 3289,
+"kb": 95
+},
+"0158": {
+"naam": "Haaksbergen",
+"panden": 464,
+"vbo": 506,
+"kb": 22
+},
+"0160": {
+"naam": "Hardenberg",
+"panden": 2102,
+"vbo": 1860,
+"kb": 88
+},
+"0163": {
+"naam": "Hellendoorn",
+"panden": 631,
+"vbo": 408,
+"kb": 27
+},
+"0164": {
+"naam": "Hengelo (O.)",
+"panden": 2166,
+"vbo": 2445,
+"kb": 86
+},
+"0166": {
+"naam": "Kampen",
+"panden": 1217,
+"vbo": 1038,
+"kb": 46
+},
+"0168": {
+"naam": "Losser",
+"panden": 600,
+"vbo": 354,
+"kb": 23
+},
+"0171": {
+"naam": "Noordoostpolder",
+"panden": 2006,
+"vbo": 2401,
+"kb": 85
+},
+"0173": {
+"naam": "Oldenzaal",
+"panden": 505,
+"vbo": 427,
+"kb": 20
+},
+"0175": {
+"naam": "Ommen",
+"panden": 515,
+"vbo": 502,
+"kb": 24
+},
+"0177": {
+"naam": "Raalte",
+"panden": 5226,
+"vbo": 942,
+"kb": 128
+},
+"0180": {
+"naam": "Staphorst",
+"panden": 1071,
+"vbo": 740,
+"kb": 43
+},
+"0183": {
+"naam": "Tubbergen",
+"panden": 744,
+"vbo": 474,
+"kb": 33
+},
+"0184": {
+"naam": "Urk",
+"panden": 650,
+"vbo": 468,
+"kb": 23
+},
+"0189": {
+"naam": "Wierden",
+"panden": 532,
+"vbo": 464,
+"kb": 24
+},
+"0193": {
+"naam": "Zwolle",
+"panden": 2723,
+"vbo": 3429,
+"kb": 115
+},
+"0197": {
+"naam": "Aalten",
+"panden": 652,
+"vbo": 362,
+"kb": 24
+},
+"0200": {
+"naam": "Apeldoorn",
+"panden": 2553,
+"vbo": 3214,
+"kb": 111
+},
+"0202": {
+"naam": "Arnhem",
+"panden": 1307,
+"vbo": 3222,
+"kb": 77
+},
+"0203": {
+"naam": "Barneveld",
+"panden": 1919,
+"vbo": 1866,
+"kb": 83
+},
+"0209": {
+"naam": "Beuningen",
+"panden": 414,
+"vbo": 163,
+"kb": 14
+},
+"0213": {
+"naam": "Brummen",
+"panden": 347,
+"vbo": 244,
+"kb": 13
+},
+"0214": {
+"naam": "Buren",
+"panden": 1145,
+"vbo": 726,
+"kb": 40
+},
+"0216": {
+"naam": "Culemborg",
+"panden": 614,
+"vbo": 662,
+"kb": 23
+},
+"0221": {
+"naam": "Doesburg",
+"panden": 237,
+"vbo": 173,
+"kb": 7
+},
+"0222": {
+"naam": "Doetinchem",
+"panden": 1690,
+"vbo": 1699,
+"kb": 66
+},
+"0225": {
+"naam": "Druten",
+"panden": 448,
+"vbo": 763,
+"kb": 22
+},
+"0226": {
+"naam": "Duiven",
+"panden": 300,
+"vbo": 339,
+"kb": 14
+},
+"0228": {
+"naam": "Ede",
+"panden": 3014,
+"vbo": 3252,
+"kb": 123
+},
+"0230": {
+"naam": "Elburg",
+"panden": 490,
+"vbo": 356,
+"kb": 20
+},
+"0232": {
+"naam": "Epe",
+"panden": 1380,
+"vbo": 1019,
+"kb": 52
+},
+"0233": {
+"naam": "Ermelo",
+"panden": 945,
+"vbo": 1160,
+"kb": 45
+},
+"0243": {
+"naam": "Harderwijk",
+"panden": 1730,
+"vbo": 1665,
+"kb": 63
+},
+"0244": {
+"naam": "Hattem",
+"panden": 837,
+"vbo": 180,
+"kb": 22
+},
+"0246": {
+"naam": "Heerde",
+"panden": 627,
+"vbo": 573,
+"kb": 24
+},
+"0252": {
+"naam": "Heumen",
+"panden": 383,
+"vbo": 150,
+"kb": 13
+},
+"0262": {
+"naam": "Lochem",
+"panden": 801,
+"vbo": 553,
+"kb": 31
+},
+"0263": {
+"naam": "Maasdriel",
+"panden": 1420,
+"vbo": 807,
+"kb": 47
+},
+"0267": {
+"naam": "Nijkerk",
+"panden": 2078,
+"vbo": 1877,
+"kb": 77
+},
+"0268": {
+"naam": "Nijmegen",
+"panden": 2121,
+"vbo": 7208,
+"kb": 141
+},
+"0269": {
+"naam": "Oldebroek",
+"panden": 1069,
+"vbo": 840,
+"kb": 40
+},
+"0273": {
+"naam": "Putten",
+"panden": 685,
+"vbo": 497,
+"kb": 27
+},
+"0274": {
+"naam": "Renkum",
+"panden": 346,
+"vbo": 640,
+"kb": 20
+},
+"0275": {
+"naam": "Rheden",
+"panden": 262,
+"vbo": 487,
+"kb": 16
+},
+"0277": {
+"naam": "Rozendaal",
+"panden": 8,
+"vbo": 4,
+"kb": 1
+},
+"0279": {
+"naam": "Scherpenzeel",
+"panden": 475,
+"vbo": 410,
+"kb": 17
+},
+"0281": {
+"naam": "Tiel",
+"panden": 466,
+"vbo": 811,
+"kb": 25
+},
+"0285": {
+"naam": "Voorst",
+"panden": 761,
+"vbo": 387,
+"kb": 27
+},
+"0289": {
+"naam": "Wageningen",
+"panden": 342,
+"vbo": 730,
+"kb": 20
+},
+"0293": {
+"naam": "Westervoort",
+"panden": 198,
+"vbo": 105,
+"kb": 6
+},
+"0294": {
+"naam": "Winterswijk",
+"panden": 704,
+"vbo": 765,
+"kb": 32
+},
+"0296": {
+"naam": "Wijchen",
+"panden": 1110,
+"vbo": 804,
+"kb": 40
+},
+"0297": {
+"naam": "Zaltbommel",
+"panden": 1195,
+"vbo": 1436,
+"kb": 50
+},
+"0299": {
+"naam": "Zevenaar",
+"panden": 1006,
+"vbo": 1099,
+"kb": 42
+},
+"0301": {
+"naam": "Zutphen",
+"panden": 560,
+"vbo": 780,
+"kb": 25
+},
+"0302": {
+"naam": "Nunspeet",
+"panden": 638,
+"vbo": 519,
+"kb": 28
+},
+"0303": {
+"naam": "Dronten",
+"panden": 1792,
+"vbo": 2001,
+"kb": 70
+},
+"0307": {
+"naam": "Amersfoort",
+"panden": 3470,
+"vbo": 4306,
+"kb": 134
+},
+"0308": {
+"naam": "Baarn",
+"panden": 268,
+"vbo": 381,
+"kb": 13
+},
+"0310": {
+"naam": "De Bilt",
+"panden": 497,
+"vbo": 773,
+"kb": 25
+},
+"0312": {
+"naam": "Bunnik",
+"panden": 227,
+"vbo": 141,
+"kb": 9
+},
+"0313": {
+"naam": "Bunschoten",
+"panden": 833,
+"vbo": 700,
+"kb": 28
+},
+"0317": {
+"naam": "Eemnes",
+"panden": 454,
+"vbo": 395,
+"kb": 16
+},
+"0321": {
+"naam": "Houten",
+"panden": 596,
+"vbo": 809,
+"kb": 27
+},
+"0327": {
+"naam": "Leusden",
+"panden": 473,
+"vbo": 484,
+"kb": 19
+},
+"0331": {
+"naam": "Lopik",
+"panden": 436,
+"vbo": 323,
+"kb": 18
+},
+"0335": {
+"naam": "Montfoort",
+"panden": 473,
+"vbo": 373,
+"kb": 17
+},
+"0339": {
+"naam": "Renswoude",
+"panden": 314,
+"vbo": 186,
+"kb": 11
+},
+"0340": {
+"naam": "Rhenen",
+"panden": 423,
+"vbo": 371,
+"kb": 18
+},
+"0342": {
+"naam": "Soest",
+"panden": 1010,
+"vbo": 1359,
+"kb": 43
+},
+"0344": {
+"naam": "Utrecht",
+"panden": 3061,
+"vbo": 19097,
+"kb": 261
+},
+"0345": {
+"naam": "Veenendaal",
+"panden": 2021,
+"vbo": 3022,
+"kb": 87
+},
+"0351": {
+"naam": "Woudenberg",
+"panden": 574,
+"vbo": 404,
+"kb": 20
+},
+"0352": {
+"naam": "Wijk bij Duurstede",
+"panden": 240,
+"vbo": 406,
+"kb": 13
+},
+"0353": {
+"naam": "IJsselstein",
+"panden": 191,
+"vbo": 527,
+"kb": 14
+},
+"0355": {
+"naam": "Zeist",
+"panden": 853,
+"vbo": 1724,
+"kb": 47
+},
+"0356": {
+"naam": "Nieuwegein",
+"panden": 1220,
+"vbo": 2985,
+"kb": 65
+},
+"0358": {
+"naam": "Aalsmeer",
+"panden": 902,
+"vbo": 1191,
+"kb": 40
+},
+"0361": {
+"naam": "Alkmaar",
+"panden": 949,
+"vbo": 3217,
+"kb": 69
+},
+"0362": {
+"naam": "Amstelveen",
+"panden": 903,
+"vbo": 3108,
+"kb": 60
+},
+"0363": {
+"naam": "Amsterdam",
+"panden": 4210,
+"vbo": 46881,
+"kb": 653
+},
+"0373": {
+"naam": "Bergen (NH.)",
+"panden": 619,
+"vbo": 818,
+"kb": 31
+},
+"0375": {
+"naam": "Beverwijk",
+"panden": 371,
+"vbo": 940,
+"kb": 24
+},
+"0376": {
+"naam": "Blaricum",
+"panden": 126,
+"vbo": 58,
+"kb": 6
+},
+"0377": {
+"naam": "Bloemendaal",
+"panden": 380,
+"vbo": 354,
+"kb": 17
+},
+"0383": {
+"naam": "Castricum",
+"panden": 672,
+"vbo": 820,
+"kb": 31
+},
+"0384": {
+"naam": "Diemen",
+"panden": 223,
+"vbo": 1859,
+"kb": 29
+},
+"0385": {
+"naam": "Edam-Volendam",
+"panden": 717,
+"vbo": 765,
+"kb": 28
+},
+"0388": {
+"naam": "Enkhuizen",
+"panden": 281,
+"vbo": 297,
+"kb": 13
+},
+"0392": {
+"naam": "Haarlem",
+"panden": 1149,
+"vbo": 7749,
+"kb": 126
+},
+"0394": {
+"naam": "Haarlemmermeer",
+"panden": 2080,
+"vbo": 6240,
+"kb": 139
+},
+"0396": {
+"naam": "Heemskerk",
+"panden": 152,
+"vbo": 321,
+"kb": 9
+},
+"0397": {
+"naam": "Heemstede",
+"panden": 111,
+"vbo": 208,
+"kb": 7
+},
+"0399": {
+"naam": "Heiloo",
+"panden": 447,
+"vbo": 454,
+"kb": 19
+},
+"0400": {
+"naam": "Den Helder",
+"panden": 578,
+"vbo": 760,
+"kb": 28
+},
+"0402": {
+"naam": "Hilversum",
+"panden": 713,
+"vbo": 2324,
+"kb": 40
+},
+"0405": {
+"naam": "Hoorn",
+"panden": 889,
+"vbo": 3183,
+"kb": 64
+},
+"0406": {
+"naam": "Huizen",
+"panden": 651,
+"vbo": 677,
+"kb": 26
+},
+"0415": {
+"naam": "Landsmeer",
+"panden": 54,
+"vbo": 120,
+"kb": 4
+},
+"0417": {
+"naam": "Laren (NH.)",
+"panden": 181,
+"vbo": 150,
+"kb": 9
+},
+"0420": {
+"naam": "Medemblik",
+"panden": 1717,
+"vbo": 942,
+"kb": 54
+},
+"0431": {
+"naam": "Oostzaan",
+"panden": 271,
+"vbo": 149,
+"kb": 9
+},
+"0432": {
+"naam": "Opmeer",
+"panden": 264,
+"vbo": 184,
+"kb": 10
+},
+"0437": {
+"naam": "Ouder-Amstel",
+"panden": 187,
+"vbo": 1418,
+"kb": 23
+},
+"0439": {
+"naam": "Purmerend",
+"panden": 1297,
+"vbo": 2803,
+"kb": 69
+},
+"0441": {
+"naam": "Schagen",
+"panden": 1461,
+"vbo": 1601,
+"kb": 64
+},
+"0448": {
+"naam": "Texel",
+"panden": 690,
+"vbo": 798,
+"kb": 32
+},
+"0450": {
+"naam": "Uitgeest",
+"panden": 147,
+"vbo": 185,
+"kb": 8
+},
+"0451": {
+"naam": "Uithoorn",
+"panden": 329,
+"vbo": 570,
+"kb": 16
+},
+"0453": {
+"naam": "Velsen",
+"panden": 505,
+"vbo": 914,
+"kb": 28
+},
+"0473": {
+"naam": "Zandvoort",
+"panden": 127,
+"vbo": 341,
+"kb": 10
+},
+"0479": {
+"naam": "Zaanstad",
+"panden": 4390,
+"vbo": 7483,
+"kb": 190
+},
+"0482": {
+"naam": "Alblasserdam",
+"panden": 374,
+"vbo": 552,
+"kb": 18
+},
+"0484": {
+"naam": "Alphen aan den Rijn",
+"panden": 2444,
+"vbo": 3476,
+"kb": 102
+},
+"0489": {
+"naam": "Barendrecht",
+"panden": 773,
+"vbo": 971,
+"kb": 28
+},
+"0498": {
+"naam": "Drechterland",
+"panden": 677,
+"vbo": 529,
+"kb": 25
+},
+"0502": {
+"naam": "Capelle aan den IJssel",
+"panden": 2267,
+"vbo": 1710,
+"kb": 61
+},
+"0503": {
+"naam": "Delft",
+"panden": 584,
+"vbo": 2708,
+"kb": 39
+},
+"0505": {
+"naam": "Dordrecht",
+"panden": 1637,
+"vbo": 3195,
+"kb": 79
+},
+"0512": {
+"naam": "Gorinchem",
+"panden": 878,
+"vbo": 772,
+"kb": 30
+},
+"0513": {
+"naam": "Gouda",
+"panden": 1110,
+"vbo": 2477,
+"kb": 58
+},
+"0518": {
+"naam": "'s-Gravenhage",
+"panden": 1998,
+"vbo": 16386,
+"kb": 254
+},
+"0523": {
+"naam": "Hardinxveld-Giessendam",
+"panden": 609,
+"vbo": 448,
+"kb": 20
+},
+"0531": {
+"naam": "Hendrik-Ido-Ambacht",
+"panden": 991,
+"vbo": 1048,
+"kb": 38
+},
+"0532": {
+"naam": "Stede Broec",
+"panden": 418,
+"vbo": 309,
+"kb": 15
+},
+"0534": {
+"naam": "Hillegom",
+"panden": 691,
+"vbo": 1219,
+"kb": 31
+},
+"0537": {
+"naam": "Katwijk",
+"panden": 447,
+"vbo": 914,
+"kb": 24
+},
+"0542": {
+"naam": "Krimpen aan den IJssel",
+"panden": 670,
+"vbo": 396,
+"kb": 20
+},
+"0546": {
+"naam": "Leiden",
+"panden": 877,
+"vbo": 6876,
+"kb": 113
+},
+"0547": {
+"naam": "Leiderdorp",
+"panden": 143,
+"vbo": 174,
+"kb": 6
+},
+"0553": {
+"naam": "Lisse",
+"panden": 375,
+"vbo": 729,
+"kb": 20
+},
+"0556": {
+"naam": "Maassluis",
+"panden": 941,
+"vbo": 1066,
+"kb": 34
+},
+"0569": {
+"naam": "Nieuwkoop",
+"panden": 885,
+"vbo": 699,
+"kb": 36
+},
+"0575": {
+"naam": "Noordwijk",
+"panden": 969,
+"vbo": 1435,
+"kb": 45
+},
+"0579": {
+"naam": "Oegstgeest",
+"panden": 441,
+"vbo": 820,
+"kb": 22
+},
+"0589": {
+"naam": "Oudewater",
+"panden": 210,
+"vbo": 147,
+"kb": 9
+},
+"0590": {
+"naam": "Papendrecht",
+"panden": 209,
+"vbo": 420,
+"kb": 10
+},
+"0597": {
+"naam": "Ridderkerk",
+"panden": 344,
+"vbo": 970,
+"kb": 23
+},
+"0599": {
+"naam": "Rotterdam",
+"panden": 4581,
+"vbo": 26081,
+"kb": 340
+},
+"0603": {
+"naam": "Rijswijk (ZH.)",
+"panden": 548,
+"vbo": 5558,
+"kb": 56
+},
+"0606": {
+"naam": "Schiedam",
+"panden": 377,
+"vbo": 2082,
+"kb": 30
+},
+"0610": {
+"naam": "Sliedrecht",
+"panden": 360,
+"vbo": 414,
+"kb": 14
+},
+"0613": {
+"naam": "Albrandswaard",
+"panden": 131,
+"vbo": 253,
+"kb": 9
+},
+"0622": {
+"naam": "Vlaardingen",
+"panden": 922,
+"vbo": 1774,
+"kb": 42
+},
+"0626": {
+"naam": "Voorschoten",
+"panden": 388,
+"vbo": 584,
+"kb": 18
+},
+"0627": {
+"naam": "Waddinxveen",
+"panden": 1157,
+"vbo": 1833,
+"kb": 52
+},
+"0629": {
+"naam": "Wassenaar",
+"panden": 427,
+"vbo": 310,
+"kb": 17
+},
+"0632": {
+"naam": "Woerden",
+"panden": 634,
+"vbo": 1259,
+"kb": 33
+},
+"0637": {
+"naam": "Zoetermeer",
+"panden": 670,
+"vbo": 2802,
+"kb": 47
+},
+"0638": {
+"naam": "Zoeterwoude",
+"panden": 198,
+"vbo": 144,
+"kb": 8
+},
+"0642": {
+"naam": "Zwijndrecht",
+"panden": 1171,
+"vbo": 1407,
+"kb": 41
+},
+"0654": {
+"naam": "Borsele",
+"panden": 620,
+"vbo": 373,
+"kb": 25
+},
+"0664": {
+"naam": "Goes",
+"panden": 1434,
+"vbo": 1910,
+"kb": 58
+},
+"0668": {
+"naam": "West Maas en Waal",
+"panden": 1245,
+"vbo": 870,
+"kb": 42
+},
+"0677": {
+"naam": "Hulst",
+"panden": 1267,
+"vbo": 844,
+"kb": 43
+},
+"0678": {
+"naam": "Kapelle",
+"panden": 531,
+"vbo": 324,
+"kb": 17
+},
+"0687": {
+"naam": "Middelburg (Z.)",
+"panden": 1217,
+"vbo": 1400,
+"kb": 50
+},
+"0703": {
+"naam": "Reimerswaal",
+"panden": 487,
+"vbo": 351,
+"kb": 21
+},
+"0715": {
+"naam": "Terneuzen",
+"panden": 1567,
+"vbo": 1592,
+"kb": 57
+},
+"0716": {
+"naam": "Tholen",
+"panden": 1452,
+"vbo": 1264,
+"kb": 54
+},
+"0717": {
+"naam": "Veere",
+"panden": 661,
+"vbo": 783,
+"kb": 35
+},
+"0718": {
+"naam": "Vlissingen",
+"panden": 752,
+"vbo": 1065,
+"kb": 32
+},
+"0736": {
+"naam": "De Ronde Venen",
+"panden": 1075,
+"vbo": 1125,
+"kb": 43
+},
+"0737": {
+"naam": "Tytsjerksteradiel",
+"panden": 781,
+"vbo": 542,
+"kb": 29
+},
+"0743": {
+"naam": "Asten",
+"panden": 675,
+"vbo": 564,
+"kb": 27
+},
+"0744": {
+"naam": "Baarle-Nassau",
+"panden": 431,
+"vbo": 222,
+"kb": 16
+},
+"0748": {
+"naam": "Bergen op Zoom",
+"panden": 1085,
+"vbo": 1585,
+"kb": 46
+},
+"0753": {
+"naam": "Best",
+"panden": 1027,
+"vbo": 898,
+"kb": 39
+},
+"0755": {
+"naam": "Boekel",
+"panden": 745,
+"vbo": 518,
+"kb": 30
+},
+"0757": {
+"naam": "Boxtel",
+"panden": 634,
+"vbo": 596,
+"kb": 26
+},
+"0758": {
+"naam": "Breda",
+"panden": 2158,
+"vbo": 6232,
+"kb": 138
+},
+"0762": {
+"naam": "Deurne",
+"panden": 1340,
+"vbo": 1124,
+"kb": 48
+},
+"0765": {
+"naam": "Pekela",
+"panden": 609,
+"vbo": 341,
+"kb": 18
+},
+"0766": {
+"naam": "Dongen",
+"panden": 497,
+"vbo": 347,
+"kb": 18
+},
+"0770": {
+"naam": "Eersel",
+"panden": 808,
+"vbo": 681,
+"kb": 34
+},
+"0772": {
+"naam": "Eindhoven",
+"panden": 2348,
+"vbo": 11605,
+"kb": 202
+},
+"0777": {
+"naam": "Etten-Leur",
+"panden": 531,
+"vbo": 581,
+"kb": 23
+},
+"0779": {
+"naam": "Geertruidenberg",
+"panden": 262,
+"vbo": 465,
+"kb": 16
+},
+"0784": {
+"naam": "Gilze en Rijen",
+"panden": 978,
+"vbo": 650,
+"kb": 34
+},
+"0785": {
+"naam": "Goirle",
+"panden": 652,
+"vbo": 592,
+"kb": 26
+},
+"0794": {
+"naam": "Helmond",
+"panden": 1809,
+"vbo": 2455,
+"kb": 76
+},
+"0796": {
+"naam": "'s-Hertogenbosch",
+"panden": 2087,
+"vbo": 3973,
+"kb": 110
+},
+"0797": {
+"naam": "Heusden",
+"panden": 962,
+"vbo": 816,
+"kb": 39
+},
+"0798": {
+"naam": "Hilvarenbeek",
+"panden": 788,
+"vbo": 540,
+"kb": 31
+},
+"0809": {
+"naam": "Loon op Zand",
+"panden": 574,
+"vbo": 1199,
+"kb": 33
+},
+"0820": {
+"naam": "Nuenen, Gerwen en Nederwetten",
+"panden": 677,
+"vbo": 765,
+"kb": 29
+},
+"0823": {
+"naam": "Oirschot",
+"panden": 738,
+"vbo": 450,
+"kb": 28
+},
+"0824": {
+"naam": "Oisterwijk",
+"panden": 964,
+"vbo": 691,
+"kb": 40
+},
+"0826": {
+"naam": "Oosterhout",
+"panden": 412,
+"vbo": 1428,
+"kb": 32
+},
+"0828": {
+"naam": "Oss",
+"panden": 2152,
+"vbo": 2855,
+"kb": 101
+},
+"0840": {
+"naam": "Rucphen",
+"panden": 687,
+"vbo": 547,
+"kb": 29
+},
+"0845": {
+"naam": "Sint-Michielsgestel",
+"panden": 413,
+"vbo": 493,
+"kb": 20
+},
+"0847": {
+"naam": "Someren",
+"panden": 806,
+"vbo": 529,
+"kb": 33
+},
+"0848": {
+"naam": "Son en Breugel",
+"panden": 257,
+"vbo": 148,
+"kb": 9
+},
+"0851": {
+"naam": "Steenbergen",
+"panden": 536,
+"vbo": 593,
+"kb": 23
+},
+"0852": {
+"naam": "Waterland",
+"panden": 768,
+"vbo": 730,
+"kb": 30
+},
+"0855": {
+"naam": "Tilburg",
+"panden": 2136,
+"vbo": 6056,
+"kb": 135
+},
+"0858": {
+"naam": "Valkenswaard",
+"panden": 684,
+"vbo": 586,
+"kb": 27
+},
+"0861": {
+"naam": "Veldhoven",
+"panden": 1155,
+"vbo": 2149,
+"kb": 59
+},
+"0865": {
+"naam": "Vught",
+"panden": 481,
+"vbo": 939,
+"kb": 26
+},
+"0866": {
+"naam": "Waalre",
+"panden": 513,
+"vbo": 642,
+"kb": 23
+},
+"0867": {
+"naam": "Waalwijk",
+"panden": 610,
+"vbo": 1236,
+"kb": 35
+},
+"0873": {
+"naam": "Woensdrecht",
+"panden": 667,
+"vbo": 497,
+"kb": 24
+},
+"0879": {
+"naam": "Zundert",
+"panden": 808,
+"vbo": 475,
+"kb": 31
+},
+"0880": {
+"naam": "Wormerland",
+"panden": 607,
+"vbo": 827,
+"kb": 24
+},
+"0882": {
+"naam": "Landgraaf",
+"panden": 460,
+"vbo": 391,
+"kb": 18
+},
+"0888": {
+"naam": "Beek (L.)",
+"panden": 82,
+"vbo": 260,
+"kb": 7
+},
+"0889": {
+"naam": "Beesel",
+"panden": 326,
+"vbo": 215,
+"kb": 12
+},
+"0893": {
+"naam": "Bergen (L.)",
+"panden": 430,
+"vbo": 334,
+"kb": 18
+},
+"0899": {
+"naam": "Brunssum",
+"panden": 497,
+"vbo": 675,
+"kb": 22
+},
+"0907": {
+"naam": "Gennep",
+"panden": 903,
+"vbo": 571,
+"kb": 29
+},
+"0917": {
+"naam": "Heerlen",
+"panden": 1311,
+"vbo": 1719,
+"kb": 57
+},
+"0928": {
+"naam": "Kerkrade",
+"panden": 585,
+"vbo": 1224,
+"kb": 32
+},
+"0935": {
+"naam": "Maastricht",
+"panden": 509,
+"vbo": 2047,
+"kb": 34
+},
+"0938": {
+"naam": "Meerssen",
+"panden": 177,
+"vbo": 208,
+"kb": 9
+},
+"0944": {
+"naam": "Mook en Middelaar",
+"panden": 321,
+"vbo": 267,
+"kb": 12
+},
+"0946": {
+"naam": "Nederweert",
+"panden": 354,
+"vbo": 213,
+"kb": 16
+},
+"0957": {
+"naam": "Roermond",
+"panden": 938,
+"vbo": 1218,
+"kb": 42
+},
+"0965": {
+"naam": "Simpelveld",
+"panden": 225,
+"vbo": 150,
+"kb": 8
+},
+"0971": {
+"naam": "Stein (L.)",
+"panden": 290,
+"vbo": 286,
+"kb": 13
+},
+"0981": {
+"naam": "Vaals",
+"panden": 174,
+"vbo": 211,
+"kb": 8
+},
+"0983": {
+"naam": "Venlo",
+"panden": 1287,
+"vbo": 2377,
+"kb": 74
+},
+"0984": {
+"naam": "Venray",
+"panden": 1454,
+"vbo": 1290,
+"kb": 57
+},
+"0986": {
+"naam": "Voerendaal",
+"panden": 120,
+"vbo": 117,
+"kb": 6
+},
+"0988": {
+"naam": "Weert",
+"panden": 718,
+"vbo": 916,
+"kb": 39
+},
+"0994": {
+"naam": "Valkenburg aan de Geul",
+"panden": 149,
+"vbo": 407,
+"kb": 13
+},
+"0995": {
+"naam": "Lelystad",
+"panden": 1632,
+"vbo": 2204,
+"kb": 68
+},
+"1507": {
+"naam": "Horst aan de Maas",
+"panden": 1640,
+"vbo": 995,
+"kb": 59
+},
+"1509": {
+"naam": "Oude IJsselstreek",
+"panden": 6618,
+"vbo": 606,
+"kb": 151
+},
+"1525": {
+"naam": "Teylingen",
+"panden": 771,
+"vbo": 810,
+"kb": 30
+},
+"1581": {
+"naam": "Utrechtse Heuvelrug",
+"panden": 1134,
+"vbo": 939,
+"kb": 45
+},
+"1586": {
+"naam": "Oost Gelre",
+"panden": 550,
+"vbo": 569,
+"kb": 27
+},
+"1598": {
+"naam": "Koggenland",
+"panden": 1025,
+"vbo": 988,
+"kb": 40
+},
+"1621": {
+"naam": "Lansingerland",
+"panden": 2890,
+"vbo": 2952,
+"kb": 104
+},
+"1640": {
+"naam": "Leudal",
+"panden": 535,
+"vbo": 412,
+"kb": 25
+},
+"1641": {
+"naam": "Maasgouw",
+"panden": 641,
+"vbo": 502,
+"kb": 25
+},
+"1652": {
+"naam": "Gemert-Bakel",
+"panden": 1874,
+"vbo": 1664,
+"kb": 73
+},
+"1655": {
+"naam": "Halderberge",
+"panden": 865,
+"vbo": 844,
+"kb": 34
+},
+"1658": {
+"naam": "Heeze-Leende",
+"panden": 697,
+"vbo": 560,
+"kb": 27
+},
+"1659": {
+"naam": "Laarbeek",
+"panden": 765,
+"vbo": 467,
+"kb": 27
+},
+"1667": {
+"naam": "Reusel-De Mierden",
+"panden": 457,
+"vbo": 384,
+"kb": 22
+},
+"1669": {
+"naam": "Roerdalen",
+"panden": 640,
+"vbo": 302,
+"kb": 21
+},
+"1674": {
+"naam": "Roosendaal",
+"panden": 811,
+"vbo": 1345,
+"kb": 40
+},
+"1676": {
+"naam": "Schouwen-Duiveland",
+"panden": 1453,
+"vbo": 1078,
+"kb": 56
+},
+"1680": {
+"naam": "Aa en Hunze",
+"panden": 624,
+"vbo": 380,
+"kb": 25
+},
+"1681": {
+"naam": "Borger-Odoorn",
+"panden": 667,
+"vbo": 345,
+"kb": 24
+},
+"1690": {
+"naam": "De Wolden",
+"panden": 600,
+"vbo": 470,
+"kb": 27
+},
+"1695": {
+"naam": "Noord-Beveland",
+"panden": 766,
+"vbo": 354,
+"kb": 24
+},
+"1696": {
+"naam": "Wijdemeren",
+"panden": 838,
+"vbo": 756,
+"kb": 32
+},
+"1699": {
+"naam": "Noordenveld",
+"panden": 705,
+"vbo": 590,
+"kb": 28
+},
+"1700": {
+"naam": "Twenterand",
+"panden": 666,
+"vbo": 590,
+"kb": 29
+},
+"1701": {
+"naam": "Westerveld",
+"panden": 437,
+"vbo": 237,
+"kb": 17
+},
+"1705": {
+"naam": "Lingewaard",
+"panden": 998,
+"vbo": 1060,
+"kb": 40
+},
+"1706": {
+"naam": "Cranendonck",
+"panden": 703,
+"vbo": 521,
+"kb": 27
+},
+"1708": {
+"naam": "Steenwijkerland",
+"panden": 2030,
+"vbo": 1046,
+"kb": 66
+},
+"1709": {
+"naam": "Moerdijk",
+"panden": 1119,
+"vbo": 1070,
+"kb": 41
+},
+"1711": {
+"naam": "Echt-Susteren",
+"panden": 815,
+"vbo": 595,
+"kb": 32
+},
+"1714": {
+"naam": "Sluis",
+"panden": 756,
+"vbo": 916,
+"kb": 40
+},
+"1719": {
+"naam": "Drimmelen",
+"panden": 989,
+"vbo": 887,
+"kb": 37
+},
+"1721": {
+"naam": "Bernheze",
+"panden": 2291,
+"vbo": 1986,
+"kb": 80
+},
+"1723": {
+"naam": "Alphen-Chaam",
+"panden": 456,
+"vbo": 214,
+"kb": 16
+},
+"1724": {
+"naam": "Bergeijk",
+"panden": 1285,
+"vbo": 941,
+"kb": 49
+},
+"1728": {
+"naam": "Bladel",
+"panden": 1110,
+"vbo": 650,
+"kb": 39
+},
+"1729": {
+"naam": "Gulpen-Wittem",
+"panden": 197,
+"vbo": 267,
+"kb": 11
+},
+"1730": {
+"naam": "Tynaarlo",
+"panden": 600,
+"vbo": 419,
+"kb": 25
+},
+"1731": {
+"naam": "Midden-Drenthe",
+"panden": 1306,
+"vbo": 789,
+"kb": 48
+},
+"1734": {
+"naam": "Overbetuwe",
+"panden": 1208,
+"vbo": 1085,
+"kb": 46
+},
+"1735": {
+"naam": "Hof van Twente",
+"panden": 1037,
+"vbo": 912,
+"kb": 45
+},
+"1740": {
+"naam": "Neder-Betuwe",
+"panden": 1146,
+"vbo": 796,
+"kb": 41
+},
+"1742": {
+"naam": "Rijssen-Holten",
+"panden": 1120,
+"vbo": 847,
+"kb": 45
+},
+"1771": {
+"naam": "Geldrop-Mierlo",
+"panden": 651,
+"vbo": 449,
+"kb": 22
+},
+"1773": {
+"naam": "Olst-Wijhe",
+"panden": 872,
+"vbo": 430,
+"kb": 29
+},
+"1774": {
+"naam": "Dinkelland",
+"panden": 863,
+"vbo": 580,
+"kb": 36
+},
+"1783": {
+"naam": "Westland",
+"panden": 4334,
+"vbo": 4006,
+"kb": 161
+},
+"1842": {
+"naam": "Midden-Delfland",
+"panden": 364,
+"vbo": 394,
+"kb": 17
+},
+"1859": {
+"naam": "Berkelland",
+"panden": 1240,
+"vbo": 806,
+"kb": 47
+},
+"1876": {
+"naam": "Bronckhorst",
+"panden": 864,
+"vbo": 713,
+"kb": 37
+},
+"1883": {
+"naam": "Sittard-Geleen",
+"panden": 1166,
+"vbo": 2111,
+"kb": 60
+},
+"1884": {
+"naam": "Kaag en Braassem",
+"panden": 814,
+"vbo": 1270,
+"kb": 40
+},
+"1891": {
+"naam": "Dantumadiel",
+"panden": 267,
+"vbo": 310,
+"kb": 15
+},
+"1892": {
+"naam": "Zuidplas",
+"panden": 1086,
+"vbo": 1275,
+"kb": 43
+},
+"1894": {
+"naam": "Peel en Maas",
+"panden": 1216,
+"vbo": 799,
+"kb": 49
+},
+"1895": {
+"naam": "Oldambt",
+"panden": 1271,
+"vbo": 842,
+"kb": 46
+},
+"1896": {
+"naam": "Zwartewaterland",
+"panden": 724,
+"vbo": 767,
+"kb": 30
+},
+"1900": {
+"naam": "Súdwest-Fryslân",
+"panden": 1600,
+"vbo": 1797,
+"kb": 71
+},
+"1901": {
+"naam": "Bodegraven-Reeuwijk",
+"panden": 683,
+"vbo": 778,
+"kb": 30
+},
+"1903": {
+"naam": "Eijsden-Margraten",
+"panden": 589,
+"vbo": 516,
+"kb": 24
+},
+"1904": {
+"naam": "Stichtse Vecht",
+"panden": 758,
+"vbo": 2126,
+"kb": 50
+},
+"1911": {
+"naam": "Hollands Kroon",
+"panden": 2255,
+"vbo": 1553,
+"kb": 76
+},
+"1916": {
+"naam": "Leidschendam-Voorburg",
+"panden": 941,
+"vbo": 1586,
+"kb": 45
+},
+"1924": {
+"naam": "Goeree-Overflakkee",
+"panden": 2167,
+"vbo": 2357,
+"kb": 87
+},
+"1926": {
+"naam": "Pijnacker-Nootdorp",
+"panden": 1012,
+"vbo": 1657,
+"kb": 47
+},
+"1930": {
+"naam": "Nissewaard",
+"panden": 1616,
+"vbo": 2702,
+"kb": 68
+},
+"1931": {
+"naam": "Krimpenerwaard",
+"panden": 1005,
+"vbo": 1029,
+"kb": 42
+},
+"1940": {
+"naam": "De Fryske Marren",
+"panden": 1222,
+"vbo": 1346,
+"kb": 58
+},
+"1942": {
+"naam": "Gooise Meren",
+"panden": 662,
+"vbo": 943,
+"kb": 32
+},
+"1945": {
+"naam": "Berg en Dal",
+"panden": 1156,
+"vbo": 876,
+"kb": 41
+},
+"1948": {
+"naam": "Meierijstad",
+"panden": 3720,
+"vbo": 4225,
+"kb": 154
+},
+"1949": {
+"naam": "Waadhoeke",
+"panden": 1175,
+"vbo": 709,
+"kb": 44
+},
+"1950": {
+"naam": "Westerwolde",
+"panden": 542,
+"vbo": 386,
+"kb": 22
+},
+"1952": {
+"naam": "Midden-Groningen",
+"panden": 2233,
+"vbo": 1324,
+"kb": 71
+},
+"1954": {
+"naam": "Beekdaelen",
+"panden": 643,
+"vbo": 446,
+"kb": 26
+},
+"1955": {
+"naam": "Montferland",
+"panden": 972,
+"vbo": 789,
+"kb": 36
+},
+"1959": {
+"naam": "Altena",
+"panden": 1400,
+"vbo": 1303,
+"kb": 59
+},
+"1960": {
+"naam": "West Betuwe",
+"panden": 1111,
+"vbo": 925,
+"kb": 44
+},
+"1961": {
+"naam": "Vijfheerenlanden",
+"panden": 1988,
+"vbo": 1609,
+"kb": 74
+},
+"1963": {
+"naam": "Hoeksche Waard",
+"panden": 2232,
+"vbo": 2108,
+"kb": 81
+},
+"1966": {
+"naam": "Het Hogeland",
+"panden": 1940,
+"vbo": 1264,
+"kb": 66
+},
+"1969": {
+"naam": "Westerkwartier",
+"panden": 1727,
+"vbo": 1456,
+"kb": 70
+},
+"1970": {
+"naam": "Noardeast-Fryslân",
+"panden": 872,
+"vbo": 789,
+"kb": 37
+},
+"1978": {
+"naam": "Molenlanden",
+"panden": 1287,
+"vbo": 958,
+"kb": 50
+},
+"1979": {
+"naam": "Eemsdelta",
+"panden": 3550,
+"vbo": 2170,
+"kb": 117
+},
+"1980": {
+"naam": "Dijk en Waard",
+"panden": 2208,
+"vbo": 4129,
+"kb": 105
+},
+"1982": {
+"naam": "Land van Cuijk",
+"panden": 3876,
+"vbo": 2367,
+"kb": 142
+},
+"1991": {
+"naam": "Maashorst",
+"panden": 1658,
+"vbo": 1596,
+"kb": 69
+},
+"1992": {
+"naam": "Voorne aan Zee",
+"panden": 1435,
+"vbo": 2055,
+"kb": 64
+}
+}
+}
